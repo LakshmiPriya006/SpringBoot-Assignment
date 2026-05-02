@@ -35,56 +35,55 @@ public class DataInitializer implements CommandLineRunner {
         // ============================================================
         //  10 Authors
         // ============================================================
-        Author a1  = authorRepository.save(new Author("George Orwell",
+        Author a1 = authorRepository.save(new Author("Ernest Hemingway",
+        "American",
+        "American novelist, short-story writer, and journalist known for his economical " +
+        "writing style and adventurous life. His novel The Old Man and the Sea won the Pulitzer Prize."));
+
+        Author a2 = authorRepository.save(new Author("Jane Austen",
                 "British",
-                "Eric Arthur Blair, known by pen name George Orwell, was an English novelist, " +
-                "essayist, journalist and critic. His work is characterised by lucid prose, " +
-                "awareness of social injustice, opposition to totalitarianism."));
+                "English novelist celebrated for her keen observations of society, manners, and " +
+                "relationships. Pride and Prejudice remains one of the most beloved novels in literature."));
 
-        Author a2  = authorRepository.save(new Author("J.K. Rowling",
+        Author a3 = authorRepository.save(new Author("Paulo Coelho",
+                "Brazilian",
+                "Brazilian lyricist and novelist best known for The Alchemist, a philosophical novel " +
+                "that has inspired millions of readers around the world."));
+
+        Author a4 = authorRepository.save(new Author("Virginia Woolf",
                 "British",
-                "Best known for the Harry Potter series, which has sold over 500 million copies " +
-                "worldwide and been translated into 80 languages."));
+                "Modernist English writer recognised for her innovative narrative techniques and " +
+                "deep psychological insight. Mrs Dalloway and To the Lighthouse are among her major works."));
 
-        Author a3  = authorRepository.save(new Author("Haruki Murakami",
-                "Japanese",
-                "Contemporary Japanese author known for surrealist fiction blending Japanese " +
-                "culture with Western influences. His works explore loneliness and identity."));
-
-        Author a4  = authorRepository.save(new Author("Gabriel García Márquez",
-                "Colombian",
-                "Nobel Prize-winning author and pioneer of magical realism in Latin American " +
-                "literature. Best known for One Hundred Years of Solitude."));
-
-        Author a5  = authorRepository.save(new Author("Toni Morrison",
-                "American",
-                "Nobel Prize-winning author known for exploring the African-American experience " +
-                "through powerful narratives. Her novel Beloved won the Pulitzer Prize."));
-
-        Author a6  = authorRepository.save(new Author("Fyodor Dostoevsky",
+        Author a5 = authorRepository.save(new Author("Leo Tolstoy",
                 "Russian",
-                "19th-century Russian novelist renowned for psychological depth and exploration " +
-                "of the human condition. Works include Crime and Punishment and The Brothers Karamazov."));
+                "Russian novelist and philosopher regarded as one of the greatest writers of all time. " +
+                "His masterpieces include War and Peace and Anna Karenina."));
 
-        Author a7  = authorRepository.save(new Author("Chimamanda Ngozi Adichie",
-                "Nigerian",
-                "Award-winning author whose works explore race, gender, and identity in both " +
-                "Nigeria and the West. Her TED talk 'We Should All Be Feminists' reached millions."));
+        Author a6 = authorRepository.save(new Author("Jhumpa Lahiri",
+                "Indian-American",
+                "Pulitzer Prize-winning author known for exploring themes of immigration, identity, " +
+                "and cultural belonging in works like Interpreter of Maladies and The Namesake."));
 
-        Author a8  = authorRepository.save(new Author("Kazuo Ishiguro",
-                "British-Japanese",
-                "Nobel Prize-winning author known for restrained prose and themes of memory " +
-                "and regret. The Remains of the Day won the Booker Prize."));
-
-        Author a9  = authorRepository.save(new Author("Isabel Allende",
-                "Chilean",
-                "Renowned Latin American author known for blending history and magical realism " +
-                "in sweeping family sagas. The House of the Spirits is her most celebrated work."));
-
-        Author a10 = authorRepository.save(new Author("Ursula K. Le Guin",
+        Author a7 = authorRepository.save(new Author("Mark Twain",
                 "American",
-                "Influential science fiction and fantasy author celebrated for imaginative " +
-                "world-building and social commentary. A central figure of 20th-century speculative fiction."));
+                "American writer and humorist celebrated for his wit and social criticism. " +
+                "The Adventures of Tom Sawyer and Adventures of Huckleberry Finn are literary classics."));
+
+        Author a8 = authorRepository.save(new Author("Franz Kafka",
+                "Czech",
+                "German-speaking writer known for surreal and existential works that explore alienation, " +
+                "bureaucracy, and anxiety. The Metamorphosis is his most famous novella."));
+
+        Author a9 = authorRepository.save(new Author("Arundhati Roy",
+                "Indian",
+                "Indian author and activist best known for The God of Small Things, which won the Booker Prize. " +
+                "Her works often address social justice and political issues."));
+
+        Author a10 = authorRepository.save(new Author("Neil Gaiman",
+                "British",
+                "Acclaimed author of fantasy, mythology, and graphic novels known for imaginative storytelling. " +
+                "Popular works include American Gods, Coraline, and The Sandman series."));
 
         // ============================================================
         //  10 Books  (one per author)
