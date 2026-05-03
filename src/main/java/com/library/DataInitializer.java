@@ -35,56 +35,57 @@ public class DataInitializer implements CommandLineRunner {
         // ============================================================
         //  10 Authors
         // ============================================================
-        Author a1 = authorRepository.save(new Author("Ernest Hemingway",
-        "American",
-        "American novelist, short-story writer, and journalist known for his economical " +
-        "writing style and adventurous life. His novel The Old Man and the Sea won the Pulitzer Prize."));
+        Author a1 = authorRepository.save(new Author("Albert Camus",
+        "French-Algerian",
+        "Nobel Prize-winning philosopher, journalist, and novelist associated with absurdism " +
+        "and existentialism. His works The Stranger and The Plague explored themes of meaning, " +
+        "rebellion, and the human condition."));
 
-        Author a2 = authorRepository.save(new Author("Jane Austen",
-                "British",
-                "English novelist celebrated for her keen observations of society, manners, and " +
-                "relationships. Pride and Prejudice remains one of the most beloved novels in literature."));
-
-        Author a3 = authorRepository.save(new Author("Paulo Coelho",
-                "Brazilian",
-                "Brazilian lyricist and novelist best known for The Alchemist, a philosophical novel " +
-                "that has inspired millions of readers around the world."));
-
-        Author a4 = authorRepository.save(new Author("Virginia Woolf",
-                "British",
-                "Modernist English writer recognised for her innovative narrative techniques and " +
-                "deep psychological insight. Mrs Dalloway and To the Lighthouse are among her major works."));
-
-        Author a5 = authorRepository.save(new Author("Leo Tolstoy",
-                "Russian",
-                "Russian novelist and philosopher regarded as one of the greatest writers of all time. " +
-                "His masterpieces include War and Peace and Anna Karenina."));
-
-        Author a6 = authorRepository.save(new Author("Jhumpa Lahiri",
-                "Indian-American",
-                "Pulitzer Prize-winning author known for exploring themes of immigration, identity, " +
-                "and cultural belonging in works like Interpreter of Maladies and The Namesake."));
-
-        Author a7 = authorRepository.save(new Author("Mark Twain",
+        Author a2 = authorRepository.save(new Author("Toni Morrison",
                 "American",
-                "American writer and humorist celebrated for his wit and social criticism. " +
-                "The Adventures of Tom Sawyer and Adventures of Huckleberry Finn are literary classics."));
+                "Pulitzer and Nobel Prize-winning novelist celebrated for powerful portrayals of " +
+                "African-American life and history. Her acclaimed novel Beloved is considered a " +
+                "masterpiece of modern literature."));
 
-        Author a8 = authorRepository.save(new Author("Franz Kafka",
-                "Czech",
-                "German-speaking writer known for surreal and existential works that explore alienation, " +
-                "bureaucracy, and anxiety. The Metamorphosis is his most famous novella."));
+        Author a3 = authorRepository.save(new Author("Haruki Murakami",
+                "Japanese",
+                "Internationally renowned Japanese novelist known for blending surrealism, loneliness, " +
+                "and pop culture references. Norwegian Wood and Kafka on the Shore brought him worldwide recognition."));
 
-        Author a9 = authorRepository.save(new Author("Arundhati Roy",
-                "Indian",
-                "Indian author and activist best known for The God of Small Things, which won the Booker Prize. " +
-                "Her works often address social justice and political issues."));
+        Author a4 = authorRepository.save(new Author("Isabel Allende",
+                "Chilean",
+                "Celebrated Latin American author known for magical realism and emotionally rich storytelling. " +
+                "The House of the Spirits became one of the most influential novels in Spanish-language literature."));
 
-        Author a10 = authorRepository.save(new Author("Neil Gaiman",
+        Author a5 = authorRepository.save(new Author("George Orwell",
                 "British",
-                "Acclaimed author of fantasy, mythology, and graphic novels known for imaginative storytelling. " +
-                "Popular works include American Gods, Coraline, and The Sandman series."));
+                "English novelist, essayist, and critic famous for political satire and social commentary. " +
+                "Animal Farm and 1984 remain among the most influential dystopian novels ever written."));
 
+        Author a6 = authorRepository.save(new Author("Maya Angelou",
+                "American",
+                "Poet, memoirist, and civil rights activist best known for I Know Why the Caged Bird Sings. " +
+                "Her works explored resilience, identity, racism, and empowerment."));
+
+        Author a7 = authorRepository.save(new Author("Kazuo Ishiguro",
+                "British",
+                "Nobel Prize-winning novelist recognised for emotionally restrained prose and themes of memory " +
+                "and regret. The Remains of the Day won the Booker Prize in 1989."));
+
+        Author a8 = authorRepository.save(new Author("Gabriel García Márquez",
+                "Colombian",
+                "Nobel Prize-winning writer and pioneer of magical realism. His masterpiece One Hundred Years " +
+                "of Solitude transformed Latin American literature and gained worldwide acclaim."));
+
+        Author a9 = authorRepository.save(new Author("Sylvia Plath",
+                "American",
+                "Influential poet and novelist known for deeply personal and emotionally intense writing. " +
+                "The Bell Jar and her poetry collections became landmarks of confessional literature."));
+
+        Author a10 = authorRepository.save(new Author("Umberto Eco",
+                "Italian",
+                "Italian novelist, philosopher, and semiotician best known for The Name of the Rose. " +
+                "His works combined historical fiction, mystery, philosophy, and intellectual analysis."));
         // ============================================================
         //  10 Books  (one per author)
         // ============================================================
